@@ -1,0 +1,68 @@
+你现在是一名资深全栈工程师。
+
+请帮我开发一个现代化 Todo List Web App。
+
+# 技术栈要求
+
+* Frontend: React + TypeScript + Vite
+* Styling: TailwindCSS
+* State Management: Zustand
+* Backend: 暂时不需要
+* Data Storage: localStorage
+* Package Manager: pnpm
+
+# 功能需求
+
+应用需要包含：
+
+1. 添加待办事项
+2. 删除待办事项
+3. 编辑待办事项
+4. 标记完成/未完成
+5. 筛选：
+
+   * 全部
+   * 已完成
+   * 未完成
+6. 支持任务优先级：
+
+   * High
+   * Medium
+   * Low
+7. 支持截止日期
+8. 支持搜索任务
+9. 页面刷新后数据仍然存在（localStorage）
+
+# UI要求
+
+* 风格现代简洁
+* 类似 Linear / Notion 风格
+* 深色模式
+* 响应式布局
+* 动画使用 Framer Motion
+* 使用卡片式设计
+* 有 hover 状态
+* 有 loading 和 empty state
+
+# 代码要求
+
+* 使用 TypeScript 严格模式
+* 组件拆分合理
+* 使用 hooks
+* 文件结构清晰
+* 所有代码添加注释
+* 不允许出现 any
+* 遵循最佳实践
+
+# 输出要求
+
+请按以下顺序输出：
+
+1. 项目目录结构
+2. 初始化命令
+3. 所有依赖安装命令
+4. 每个文件的完整代码
+5. 如何运行项目
+6. 后续可扩展建议
+
+请一步一步输出，不要省略代码。

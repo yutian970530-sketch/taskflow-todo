@@ -1,0 +1,581 @@
+{
+  "file": "c:\\Users\\5080\\Downloads\\北京广告代理商销售数据Demo - 副本.xlsx",
+  "company": {
+    "总流水(万元)": {
+      "this": 6361,
+      "last": 5915,
+      "yoy": "18%",
+      "note": "Q2投放增长明显"
+    },
+    "总客户数": {
+      "this": 270,
+      "last": 262,
+      "yoy": "12%",
+      "note": "新增教育行业客户"
+    },
+    "新增客户数": {
+      "this": 18,
+      "last": 14,
+      "yoy": "22%",
+      "note": "短视频需求增长"
+    },
+    "流失客户数": {
+      "this": 6,
+      "last": 8,
+      "yoy": "-25%",
+      "note": "客户稳定性提升"
+    },
+    "平均客单价(万元)": {
+      "this": 23.56,
+      "last": 20.8,
+      "yoy": "9%",
+      "note": "KA客户贡献增加"
+    },
+    "团队回款率": {
+      "this": "91%",
+      "last": "88%",
+      "yoy": "3%",
+      "note": "财务回款效率提升"
+    }
+  },
+  "team_total_wk": 6361,
+  "team_total_last": 6318,
+  "team_growth_pct": 0.7,
+  "dept_agg": [
+    {
+      "dept": "KA事业部",
+      "revenue_wk": 1878,
+      "revenue_last": 1946,
+      "headcount": 9,
+      "growth": -3.5
+    },
+    {
+      "dept": "品牌事业部",
+      "revenue_wk": 907,
+      "revenue_last": 872,
+      "headcount": 5,
+      "growth": 4.0
+    },
+    {
+      "dept": "效果广告事业部",
+      "revenue_wk": 1945,
+      "revenue_last": 1871,
+      "headcount": 8,
+      "growth": 4.0
+    },
+    {
+      "dept": "电商事业部",
+      "revenue_wk": 1631,
+      "revenue_last": 1629,
+      "headcount": 8,
+      "growth": 0.1
+    }
+  ],
+  "top5_sales": [
+    {
+      "name": "胡斌",
+      "dept": "效果广告事业部",
+      "revenue_wk": 336,
+      "growth": "3.4%",
+      "collection_rate": "85%",
+      "key_client": "汽车客户596"
+    },
+    {
+      "name": "杨凯",
+      "dept": "电商事业部",
+      "revenue_wk": 310,
+      "growth": "-16.2%",
+      "collection_rate": "97%",
+      "key_client": "游戏客户589"
+    },
+    {
+      "name": "林杰",
+      "dept": "KA事业部",
+      "revenue_wk": 303,
+      "growth": "-11.9%",
+      "collection_rate": "94%",
+      "key_client": "医美客户878"
+    },
+    {
+      "name": "马龙",
+      "dept": "效果广告事业部",
+      "revenue_wk": 270,
+      "growth": "3.4%",
+      "collection_rate": "95%",
+      "key_client": "金融客户585"
+    },
+    {
+      "name": "黄涛",
+      "dept": "电商事业部",
+      "revenue_wk": 269,
+      "growth": "-7.9%",
+      "collection_rate": "87%",
+      "key_client": "医美客户678"
+    }
+  ],
+  "bottom5_sales": [
+    {
+      "name": "冯晨",
+      "dept": "品牌事业部",
+      "revenue_wk": 148,
+      "growth": "22.3%",
+      "collection_rate": "95%"
+    },
+    {
+      "name": "王磊",
+      "dept": "电商事业部",
+      "revenue_wk": 142,
+      "growth": "-11.8%",
+      "collection_rate": "92%"
+    },
+    {
+      "name": "高翔",
+      "dept": "KA事业部",
+      "revenue_wk": 126,
+      "growth": "31.2%",
+      "collection_rate": "86%"
+    },
+    {
+      "name": "唐宇",
+      "dept": "电商事业部",
+      "revenue_wk": 122,
+      "growth": "8.9%",
+      "collection_rate": "91%"
+    },
+    {
+      "name": "李强",
+      "dept": "品牌事业部",
+      "revenue_wk": 120,
+      "growth": "-14.3%",
+      "collection_rate": "95%"
+    }
+  ],
+  "full_ranking": [
+    {
+      "name": "胡斌",
+      "dept": "效果广告事业部",
+      "revenue_wk": 336,
+      "growth": "3.4%",
+      "client_cnt": 6,
+      "collection_rate": "85%"
+    },
+    {
+      "name": "杨凯",
+      "dept": "电商事业部",
+      "revenue_wk": 310,
+      "growth": "-16.2%",
+      "client_cnt": 6,
+      "collection_rate": "97%"
+    },
+    {
+      "name": "林杰",
+      "dept": "KA事业部",
+      "revenue_wk": 303,
+      "growth": "-11.9%",
+      "client_cnt": 13,
+      "collection_rate": "94%"
+    },
+    {
+      "name": "马龙",
+      "dept": "效果广告事业部",
+      "revenue_wk": 270,
+      "growth": "3.4%",
+      "client_cnt": 14,
+      "collection_rate": "95%"
+    },
+    {
+      "name": "黄涛",
+      "dept": "电商事业部",
+      "revenue_wk": 269,
+      "growth": "-7.9%",
+      "client_cnt": 14,
+      "collection_rate": "87%"
+    },
+    {
+      "name": "罗飞",
+      "dept": "电商事业部",
+      "revenue_wk": 259,
+      "growth": "30.2%",
+      "client_cnt": 13,
+      "collection_rate": "83%"
+    },
+    {
+      "name": "韩松",
+      "dept": "KA事业部",
+      "revenue_wk": 252,
+      "growth": "-14.6%",
+      "client_cnt": 14,
+      "collection_rate": "88%"
+    },
+    {
+      "name": "吴昊",
+      "dept": "效果广告事业部",
+      "revenue_wk": 250,
+      "growth": "-7.1%",
+      "client_cnt": 9,
+      "collection_rate": "82%"
+    },
+    {
+      "name": "彭博",
+      "dept": "品牌事业部",
+      "revenue_wk": 249,
+      "growth": "0.4%",
+      "client_cnt": 13,
+      "collection_rate": "95%"
+    },
+    {
+      "name": "谢辉",
+      "dept": "KA事业部",
+      "revenue_wk": 242,
+      "growth": "27.4%",
+      "client_cnt": 7,
+      "collection_rate": "84%"
+    },
+    {
+      "name": "陈超",
+      "dept": "效果广告事业部",
+      "revenue_wk": 234,
+      "growth": "-1.7%",
+      "client_cnt": 13,
+      "collection_rate": "99%"
+    },
+    {
+      "name": "曹鹏",
+      "dept": "效果广告事业部",
+      "revenue_wk": 231,
+      "growth": "15.5%",
+      "client_cnt": 6,
+      "collection_rate": "88%"
+    },
+    {
+      "name": "卢俊",
+      "dept": "KA事业部",
+      "revenue_wk": 231,
+      "growth": "-2.5%",
+      "client_cnt": 14,
+      "collection_rate": "87%"
+    },
+    {
+      "name": "刘洋",
+      "dept": "效果广告事业部",
+      "revenue_wk": 229,
+      "growth": "18.0%",
+      "client_cnt": 10,
+      "collection_rate": "91%"
+    },
+    {
+      "name": "邓凯",
+      "dept": "品牌事业部",
+      "revenue_wk": 225,
+      "growth": "-0.9%",
+      "client_cnt": 9,
+      "collection_rate": "87%"
+    },
+    {
+      "name": "朱峰",
+      "dept": "效果广告事业部",
+      "revenue_wk": 210,
+      "growth": "-5.8%",
+      "client_cnt": 7,
+      "collection_rate": "82%"
+    },
+    {
+      "name": "张伟",
+      "dept": "电商事业部",
+      "revenue_wk": 208,
+      "growth": "24.6%",
+      "client_cnt": 8,
+      "collection_rate": "93%"
+    },
+    {
+      "name": "何凯",
+      "dept": "KA事业部",
+      "revenue_wk": 204,
+      "growth": "-13.2%",
+      "client_cnt": 10,
+      "collection_rate": "98%"
+    },
+    {
+      "name": "孙宇",
+      "dept": "效果广告事业部",
+      "revenue_wk": 185,
+      "growth": "14.9%",
+      "client_cnt": 13,
+      "collection_rate": "82%"
+    },
+    {
+      "name": "徐晨",
+      "dept": "KA事业部",
+      "revenue_wk": 179,
+      "growth": "2.9%",
+      "client_cnt": 11,
+      "collection_rate": "90%"
+    },
+    {
+      "name": "郑凯",
+      "dept": "KA事业部",
+      "revenue_wk": 172,
+      "growth": "-5.0%",
+      "client_cnt": 12,
+      "collection_rate": "94%"
+    },
+    {
+      "name": "赵鹏",
+      "dept": "电商事业部",
+      "revenue_wk": 171,
+      "growth": "-12.3%",
+      "client_cnt": 11,
+      "collection_rate": "92%"
+    },
+    {
+      "name": "宋涛",
+      "dept": "KA事业部",
+      "revenue_wk": 169,
+      "growth": "-12.9%",
+      "client_cnt": 13,
+      "collection_rate": "91%"
+    },
+    {
+      "name": "郭阳",
+      "dept": "品牌事业部",
+      "revenue_wk": 165,
+      "growth": "21.3%",
+      "client_cnt": 11,
+      "collection_rate": "89%"
+    },
+    {
+      "name": "周鑫",
+      "dept": "电商事业部",
+      "revenue_wk": 150,
+      "growth": "12.8%",
+      "client_cnt": 11,
+      "collection_rate": "95%"
+    },
+    {
+      "name": "冯晨",
+      "dept": "品牌事业部",
+      "revenue_wk": 148,
+      "growth": "22.3%",
+      "client_cnt": 6,
+      "collection_rate": "95%"
+    },
+    {
+      "name": "王磊",
+      "dept": "电商事业部",
+      "revenue_wk": 142,
+      "growth": "-11.8%",
+      "client_cnt": 12,
+      "collection_rate": "92%"
+    },
+    {
+      "name": "高翔",
+      "dept": "KA事业部",
+      "revenue_wk": 126,
+      "growth": "31.2%",
+      "client_cnt": 14,
+      "collection_rate": "86%"
+    },
+    {
+      "name": "唐宇",
+      "dept": "电商事业部",
+      "revenue_wk": 122,
+      "growth": "8.9%",
+      "client_cnt": 10,
+      "collection_rate": "91%"
+    },
+    {
+      "name": "李强",
+      "dept": "品牌事业部",
+      "revenue_wk": 120,
+      "growth": "-14.3%",
+      "client_cnt": 7,
+      "collection_rate": "95%"
+    }
+  ],
+  "risk_high_count": 96,
+  "risk_high_top15": [
+    {
+      "client": "医美品牌客户235",
+      "owner": "彭博",
+      "industry": "医美",
+      "annual_budget": 595,
+      "wk_spend": 25,
+      "status": "预算下降",
+      "payment": "延迟",
+      "risk": "高"
+    },
+    {
+      "client": "本地生活品牌客户72",
+      "owner": "陈超",
+      "industry": "本地生活",
+      "annual_budget": 584,
+      "wk_spend": 13,
+      "status": "待续约",
+      "payment": "部分回款",
+      "risk": "高"
+    },
+    {
+      "client": "医美品牌客户228",
+      "owner": "赵鹏",
+      "industry": "医美",
+      "annual_budget": 583,
+      "wk_spend": 38,
+      "status": "待续约",
+      "payment": "部分回款",
+      "risk": "高"
+    },
+    {
+      "client": "汽车品牌客户238",
+      "owner": "唐宇",
+      "industry": "汽车",
+      "annual_budget": 579,
+      "wk_spend": 8,
+      "status": "稳定合作",
+      "payment": "部分回款",
+      "risk": "高"
+    },
+    {
+      "client": "教育品牌客户261",
+      "owner": "何凯",
+      "industry": "教育",
+      "annual_budget": 577,
+      "wk_spend": 55,
+      "status": "预算增长",
+      "payment": "延迟",
+      "risk": "高"
+    },
+    {
+      "client": "金融品牌客户54",
+      "owner": "曹鹏",
+      "industry": "金融",
+      "annual_budget": 553,
+      "wk_spend": 15,
+      "status": "待续约",
+      "payment": "部分回款",
+      "risk": "高"
+    },
+    {
+      "client": "3C数码品牌客户167",
+      "owner": "郭阳",
+      "industry": "3C数码",
+      "annual_budget": 540,
+      "wk_spend": 56,
+      "status": "预算下降",
+      "payment": "部分回款",
+      "risk": "高"
+    },
+    {
+      "client": "汽车品牌客户161",
+      "owner": "谢辉",
+      "industry": "汽车",
+      "annual_budget": 538,
+      "wk_spend": 33,
+      "status": "预算增长",
+      "payment": "正常",
+      "risk": "高"
+    },
+    {
+      "client": "电商品牌客户148",
+      "owner": "马龙",
+      "industry": "电商",
+      "annual_budget": 537,
+      "wk_spend": 26,
+      "status": "高风险",
+      "payment": "延迟",
+      "risk": "高"
+    },
+    {
+      "client": "游戏品牌客户254",
+      "owner": "何凯",
+      "industry": "游戏",
+      "annual_budget": 529,
+      "wk_spend": 43,
+      "status": "高风险",
+      "payment": "部分回款",
+      "risk": "高"
+    },
+    {
+      "client": "3C数码品牌客户250",
+      "owner": "郑凯",
+      "industry": "3C数码",
+      "annual_budget": 520,
+      "wk_spend": 50,
+      "status": "预算增长",
+      "payment": "部分回款",
+      "risk": "高"
+    },
+    {
+      "client": "本地生活品牌客户130",
+      "owner": "王磊",
+      "industry": "本地生活",
+      "annual_budget": 517,
+      "wk_spend": 7,
+      "status": "预算下降",
+      "payment": "正常",
+      "risk": "高"
+    },
+    {
+      "client": "游戏品牌客户259",
+      "owner": "宋涛",
+      "industry": "游戏",
+      "annual_budget": 512,
+      "wk_spend": 43,
+      "status": "待续约",
+      "payment": "延迟",
+      "risk": "高"
+    },
+    {
+      "client": "游戏品牌客户196",
+      "owner": "张伟",
+      "industry": "游戏",
+      "annual_budget": 511,
+      "wk_spend": 14,
+      "status": "待续约",
+      "payment": "延迟",
+      "risk": "高"
+    },
+    {
+      "client": "医美品牌客户96",
+      "owner": "林杰",
+      "industry": "医美",
+      "annual_budget": 510,
+      "wk_spend": 22,
+      "status": "高风险",
+      "payment": "延迟",
+      "risk": "高"
+    }
+  ],
+  "delayed_payment_count": 191,
+  "status_dist": {
+    "待续约": 61,
+    "预算下降": 59,
+    "高风险": 53,
+    "预算增长": 51,
+    "稳定合作": 46
+  },
+  "payment_dist": {
+    "延迟": 97,
+    "部分回款": 94,
+    "正常": 79
+  },
+  "industry_rev_top": {
+    "3C数码": 1438,
+    "游戏": 1328,
+    "医美": 1060,
+    "本地生活": 1033,
+    "汽车": 1003,
+    "电商": 884,
+    "金融": 851,
+    "教育": 776
+  },
+  "notes_freq": {
+    "需加强客户维护": 7,
+    "重点跟进KA客户": 7,
+    "短视频投放效果良好": 6,
+    "存在回款压力": 4,
+    "客户有追加投放意向": 4,
+    "重点推进Q3预算": 2
+  },
+  "lost_clients_total": 30,
+  "new_clients_total": 46
+}
